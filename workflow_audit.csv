@@ -1,0 +1,91 @@
+case_id,week_index,workflow_mode,complexity_tier,processing_minutes,quality_score,flag_triggered,outcome_status,net_value_usd
+WF-1001,2,Manual Review,Standard,7.29,94.3,1,Needs Rework,0.0
+WF-1002,10,AI Automated,Edge Case,8.12,67.7,1,Rejected / Escalated,0.0
+WF-1003,8,AI Automated,Standard,2.44,100.0,0,Approved / Completed,380.89
+WF-1004,6,Manual Review,Complex,16.14,84.8,0,Approved / Completed,1215.33
+WF-1005,6,AI Automated,Standard,3.79,86.1,0,Approved / Completed,276.07
+WF-1006,11,AI Automated,Standard,2.04,83.0,0,Approved / Completed,378.97
+WF-1007,2,AI Automated,Standard,2.11,80.0,0,Needs Rework,0.0
+WF-1008,9,Manual Review,Edge Case,62.89,77.0,0,Needs Rework,0.0
+WF-1009,3,Manual Review,Complex,36.18,81.6,1,Needs Rework,0.0
+WF-1010,2,Manual Review,Standard,8.26,100.0,0,Approved / Completed,370.06
+WF-1011,7,Manual Review,Standard,8.65,95.4,0,Approved / Completed,419.53
+WF-1012,12,AI Automated,Standard,2.07,85.2,1,Needs Rework,0.0
+WF-1013,9,Manual Review,Complex,16.27,84.9,0,Approved / Completed,1247.61
+WF-1014,10,AI Automated,Standard,3.47,89.6,0,Approved / Completed,454.31
+WF-1015,9,AI Automated,Standard,2.2,89.4,0,Approved / Completed,442.12
+WF-1016,10,Manual Review,Edge Case,62.03,85.1,0,Approved / Completed,1595.9
+WF-1017,7,AI Automated,Edge Case,4.55,73.0,0,Needs Rework,0.0
+WF-1018,2,Manual Review,Standard,11.4,98.1,0,Approved / Completed,486.81
+WF-1019,11,Manual Review,Complex,11.8,89.5,0,Approved / Completed,1160.86
+WF-1020,6,Manual Review,Standard,8.5,91.6,0,Approved / Completed,462.36
+WF-1021,7,Manual Review,Complex,31.49,86.7,0,Approved / Completed,1186.54
+WF-1022,5,Manual Review,Standard,10.63,83.3,0,Approved / Completed,476.57
+WF-1023,3,AI Automated,Complex,10.44,88.5,0,Approved / Completed,1082.0
+WF-1024,12,AI Automated,Complex,4.67,75.5,0,Needs Rework,0.0
+WF-1025,10,AI Automated,Complex,8.62,91.0,0,Approved / Completed,1393.72
+WF-1026,8,AI Automated,Standard,2.68,94.3,0,Approved / Completed,517.07
+WF-1027,5,AI Automated,Edge Case,6.56,65.8,0,Needs Rework,0.0
+WF-1028,10,Manual Review,Standard,13.84,97.3,0,Approved / Completed,434.56
+WF-1029,7,AI Automated,Standard,3.73,100.0,0,Approved / Completed,509.19
+WF-1030,6,AI Automated,Complex,2.37,73.2,1,Rejected / Escalated,0.0
+WF-1031,6,AI Automated,Standard,1.74,95.8,0,Approved / Completed,393.39
+WF-1032,3,AI Automated,Edge Case,4.75,61.9,1,Rejected / Escalated,0.0
+WF-1033,2,Manual Review,Edge Case,21.7,79.4,0,Needs Rework,0.0
+WF-1034,7,Manual Review,Standard,14.74,80.4,0,Approved / Completed,474.65
+WF-1035,11,Manual Review,Edge Case,28.78,91.9,0,Approved / Completed,1162.94
+WF-1036,1,Manual Review,Standard,7.59,84.3,0,Approved / Completed,569.55
+WF-1037,11,AI Automated,Complex,5.67,73.7,0,Needs Rework,0.0
+WF-1038,10,Manual Review,Standard,12.94,94.3,0,Approved / Completed,468.99
+WF-1039,4,AI Automated,Edge Case,8.47,69.9,1,Rejected / Escalated,0.0
+WF-1040,8,AI Automated,Standard,2.05,98.5,0,Approved / Completed,364.26
+WF-1041,2,AI Automated,Standard,2.08,85.4,0,Approved / Completed,383.4
+WF-1042,10,Manual Review,Standard,10.26,93.1,0,Approved / Completed,557.65
+WF-1043,9,AI Automated,Edge Case,11.03,71.2,0,Needs Rework,0.0
+WF-1044,5,AI Automated,Edge Case,21.38,56.0,0,Needs Rework,0.0
+WF-1045,1,AI Automated,Complex,9.88,82.8,0,Approved / Completed,1421.08
+WF-1046,12,AI Automated,Edge Case,3.65,55.0,1,Rejected / Escalated,0.0
+WF-1047,6,Manual Review,Edge Case,20.71,85.9,0,Approved / Completed,1942.0
+WF-1048,11,AI Automated,Complex,2.54,78.4,0,Needs Rework,0.0
+WF-1049,9,AI Automated,Standard,1.78,92.3,0,Approved / Completed,461.2
+WF-1050,10,AI Automated,Complex,6.76,82.0,0,Approved / Completed,1004.13
+WF-1051,10,Manual Review,Complex,16.81,92.5,0,Approved / Completed,1068.5
+WF-1052,3,AI Automated,Standard,2.78,90.1,1,Needs Rework,0.0
+WF-1053,5,AI Automated,Standard,3.2,81.3,0,Approved / Completed,329.94
+WF-1054,6,AI Automated,Complex,1.68,87.6,1,Needs Rework,0.0
+WF-1055,6,Manual Review,Standard,8.53,99.0,0,Approved / Completed,557.54
+WF-1056,1,Manual Review,Edge Case,27.27,82.5,1,Needs Rework,0.0
+WF-1057,7,Manual Review,Standard,15.89,88.4,0,Approved / Completed,401.85
+WF-1058,2,AI Automated,Standard,1.13,88.3,0,Approved / Completed,515.09
+WF-1059,9,Manual Review,Edge Case,53.84,85.2,0,Approved / Completed,1503.5
+WF-1060,9,Manual Review,Standard,11.38,82.9,0,Approved / Completed,525.19
+WF-1061,12,Manual Review,Standard,7.55,87.1,0,Approved / Completed,397.0
+WF-1062,9,AI Automated,Complex,5.82,80.5,0,Approved / Completed,1224.92
+WF-1063,5,AI Automated,Edge Case,13.59,59.9,1,Rejected / Escalated,0.0
+WF-1064,12,AI Automated,Standard,3.56,95.4,0,Approved / Completed,481.05
+WF-1065,5,Manual Review,Standard,9.04,100.0,0,Approved / Completed,618.24
+WF-1066,4,AI Automated,Complex,4.95,90.1,0,Approved / Completed,974.95
+WF-1067,11,AI Automated,Edge Case,8.71,69.4,0,Needs Rework,0.0
+WF-1068,5,AI Automated,Complex,3.3,66.5,1,Rejected / Escalated,0.0
+WF-1069,1,Manual Review,Standard,6.21,91.4,1,Needs Rework,0.0
+WF-1070,6,AI Automated,Standard,5.26,83.8,0,Approved / Completed,478.16
+WF-1071,10,Manual Review,Standard,8.14,94.0,0,Approved / Completed,500.15
+WF-1072,3,Manual Review,Standard,8.35,86.7,0,Approved / Completed,450.51
+WF-1073,6,Manual Review,Complex,48.3,95.9,0,Approved / Completed,1168.94
+WF-1074,2,AI Automated,Standard,2.86,89.7,0,Approved / Completed,386.86
+WF-1075,9,Manual Review,Complex,21.2,91.7,0,Approved / Completed,1374.65
+WF-1076,6,Manual Review,Complex,20.69,90.5,0,Approved / Completed,1086.1
+WF-1077,4,Manual Review,Complex,25.68,86.2,0,Approved / Completed,737.9
+WF-1078,3,AI Automated,Standard,1.12,97.7,0,Approved / Completed,391.72
+WF-1079,7,AI Automated,Edge Case,3.81,66.9,1,Rejected / Escalated,0.0
+WF-1080,9,AI Automated,Complex,14.26,73.8,0,Needs Rework,0.0
+WF-1081,12,AI Automated,Complex,5.92,75.8,0,Needs Rework,0.0
+WF-1082,6,AI Automated,Standard,2.3,96.9,1,Needs Rework,0.0
+WF-1083,2,AI Automated,Standard,2.57,85.8,0,Approved / Completed,522.72
+WF-1084,10,AI Automated,Edge Case,15.61,60.3,1,Rejected / Escalated,0.0
+WF-1085,8,Manual Review,Standard,15.78,100.0,0,Approved / Completed,414.15
+WF-1086,9,AI Automated,Standard,4.23,88.9,0,Approved / Completed,576.74
+WF-1087,2,Manual Review,Standard,8.28,90.5,0,Approved / Completed,486.64
+WF-1088,4,Manual Review,Complex,9.93,85.0,0,Approved / Completed,1387.6
+WF-1089,10,AI Automated,Edge Case,2.55,54.4,1,Rejected / Escalated,0.0
+WF-1090,10,Manual Review,Standard,6.94,92.0,0,Approved / Completed,429.48
